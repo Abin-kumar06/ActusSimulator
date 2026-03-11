@@ -206,7 +206,7 @@ function CheckRow({ label, status }) {
 
     return (
         <motion.div
-            whileHover={{ x: 10, backgroundColor: "rgba(197, 160, 89, 0.05)" }}
+            whileHover={{ x: 5, backgroundColor: "rgba(197, 160, 89, 0.03)" }}
             className="flex justify-between items-center py-1.5 border-b border-[var(--border-light)] last:border-0 transition-colors cursor-default px-2 -mx-2"
         >
             <span className="text-sm text-[var(--text-primary)] group-hover:text-[var(--accent-primary)] transition-colors">{label}</span>
@@ -228,7 +228,7 @@ function IssueRow({ type, field, desc, severity }) {
                 hidden: { opacity: 0, x: -10 },
                 visible: { opacity: 1, x: 0 }
             }}
-            whileHover={{ backgroundColor: "rgba(197, 160, 89, 0.05)", x: 5 }}
+            whileHover={{ backgroundColor: "rgba(197, 160, 89, 0.03)", x: 3 }}
             className="border-t border-[var(--border-light)] transition-colors cursor-default"
         >
             <td className="py-3 pr-4 font-mono text-[11px] text-[var(--text-secondary)] whitespace-nowrap">{type}</td>

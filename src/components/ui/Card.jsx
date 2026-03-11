@@ -13,14 +13,14 @@ export function Card({ children, className, glow = false }) {
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             whileHover={{
-                y: -8,
+                y: -4,
                 scale: 1.01,
-                boxShadow: "0 20px 40px -10px rgba(0, 0, 0, 0.1), 0 0 20px rgba(197, 160, 89, 0.1)"
+                boxShadow: "0 12px 24px -8px rgba(0, 0, 0, 0.08), 0 0 15px rgba(197, 160, 89, 0.05)"
             }}
             transition={{
-                duration: 0.5,
-                ease: 'easeOut',
-                scale: { type: "spring", stiffness: 400, damping: 17 }
+                duration: 0.4,
+                ease: [0.25, 1, 0.5, 1], // Decelerated ease
+                scale: { type: "spring", stiffness: 300, damping: 20 }
             }}
             className={cn(
                 "glass-panel p-6 relative overflow-hidden group transition-all duration-300",

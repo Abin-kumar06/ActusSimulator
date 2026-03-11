@@ -120,10 +120,10 @@ function DashboardStat({ label, value }) {
                 visible: { opacity: 1, y: 0 }
             }}
             whileHover={{
-                scale: 1.05,
-                y: -5,
-                borderColor: "rgba(197, 160, 89, 0.4)",
-                boxShadow: "0 10px 20px -5px rgba(0, 0, 0, 0.1)"
+                scale: 1.02,
+                y: -3,
+                borderColor: "rgba(197, 160, 89, 0.3)",
+                boxShadow: "0 8px 16px -4px rgba(0, 0, 0, 0.06)"
             }}
             className="glass-panel border-white/25 p-5 shadow-sm cursor-default"
         >

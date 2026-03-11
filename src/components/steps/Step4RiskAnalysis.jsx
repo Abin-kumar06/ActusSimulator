@@ -106,8 +106,8 @@ export function Step4RiskAnalysis({ contractData, riskData, cashflows }) {
                                 hidden: { opacity: 0, x: -10 },
                                 visible: { opacity: 1, x: 0 }
                             }}
-                            whileHover={{ scale: 1.02, x: 5 }}
-                            transition={{ type: "spring", stiffness: 400, damping: 10 }}
+                            whileHover={{ scale: 1.01, x: 3 }}
+                            transition={{ type: "spring", stiffness: 300, damping: 20 }}
                             className="group/bar cursor-default"
                         >
                             <div className="flex justify-between mb-2">
@@ -142,7 +142,7 @@ function IndicatorRow({ label, val, bad, warn, color }) {
 
     return (
         <motion.div
-            whileHover={{ x: 10, backgroundColor: "rgba(197, 160, 89, 0.05)" }}
+            whileHover={{ x: 5, backgroundColor: "rgba(197, 160, 89, 0.03)" }}
             className="flex justify-between items-center py-2 border-b border-slate-100 last:border-0 transition-colors px-2 -mx-2 cursor-default"
         >
             <span className="text-[11px] font-bold uppercase tracking-tight text-[var(--text-dim)]">{label}</span>

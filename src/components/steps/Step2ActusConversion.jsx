@@ -55,7 +55,7 @@ export function Step2ActusConversion({ contractData, actusJSON }) {
 function StatBox({ label, value }) {
     return (
         <motion.div
-            whileHover={{ scale: 1.05, y: -5, borderColor: "rgba(197, 160, 89, 0.4)" }}
+            whileHover={{ scale: 1.02, y: -3, borderColor: "rgba(197, 160, 89, 0.3)" }}
             className="bg-white border border-[var(--border-strong)] p-5 rounded shadow-sm cursor-default"
         >
             <div className="font-sans text-[9px] tracking-[0.2em] uppercase text-[var(--accent-primary)] mb-2 font-black">{label}</div>

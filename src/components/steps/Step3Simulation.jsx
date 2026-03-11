@@ -113,7 +113,7 @@ export function Step3Simulation({ cashflows }) {
                                             hidden: { opacity: 0, x: -5 },
                                             visible: { opacity: 1, x: 0 }
                                         }}
-                                        whileHover={{ backgroundColor: "rgba(197, 160, 89, 0.05)", x: 5 }}
+                                        whileHover={{ backgroundColor: "rgba(197, 160, 89, 0.03)", x: 3 }}
                                         className="transition-colors cursor-default"
                                     >
                                         <td className="py-3 px-3 font-mono text-[11px] text-[var(--text-dim)]">{c.period}</td>
@@ -144,10 +144,10 @@ function StatBox({ label, value }) {
                 visible: { opacity: 1, scale: 1 }
             }}
             whileHover={{
-                scale: 1.05,
-                y: -5,
-                borderColor: "rgba(197, 160, 89, 0.4)",
-                boxShadow: "0 10px 20px -5px rgba(0, 0, 0, 0.1)"
+                scale: 1.02,
+                y: -3,
+                borderColor: "rgba(197, 160, 89, 0.3)",
+                boxShadow: "0 8px 16px -4px rgba(0, 0, 0, 0.06)"
             }}
             className="glass-panel border-white/30 p-5 shadow-sm cursor-default"
         >

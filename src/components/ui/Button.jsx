@@ -19,8 +19,8 @@ export function Button({
 
     return (
         <motion.button
-            whileHover={{ scale: 1.05, y: -2 }}
-            whileTap={{ scale: 0.95 }}
+            whileHover={{ scale: 1.02, y: -1 }}
+            whileTap={{ scale: 0.98 }}
             className={cn(baseStyle, variants[variant], className)}
             {...props}
         >
